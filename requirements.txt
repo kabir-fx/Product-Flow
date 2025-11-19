@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+celery
+redis
+python-multipart
+psycopg2-binary
+pydantic-settings
+alembic
+requests
